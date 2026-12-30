@@ -37,7 +37,7 @@ jobs:
         run: mvn package
 
       - name: Verify class file versions
-        uses: pivovarit/verify-jar-action@v1.4.0
+        uses: pivovarit/verify-jar-action@v1.5.0
         with:
           java-version: '8'
 
